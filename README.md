@@ -4,7 +4,7 @@
 
 I build tools that connect enterprise systems (SAP, Datasphere, ABAP) with modern AI agents, and I run side projects in e-commerce and restaurant tech. If something is repetitive, I try to automate it.
 
-🌐 [dimitrirybak.de](http://dimitrirybak.de/) · 📧 dima_rybak@yahoo.de · 🐙 [@DimiDR](https://github.com/DimiDR)
+📧 dima_rybak@yahoo.de · 🐙 [@DimiDR](https://github.com/DimiDR)
 
 ---
 
